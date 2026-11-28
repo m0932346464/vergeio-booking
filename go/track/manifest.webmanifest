@@ -1,0 +1,13 @@
+{
+  "name": "VergeIO 報備追蹤",
+  "short_name": "VergeIO追蹤",
+  "start_url": "./",
+  "display": "browser",
+  "theme_color": "#0B6E4F",
+  "background_color": "#F3F4F7",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>VergeIO 報備追蹤</title>
+<meta name="apple-mobile-web-app-title" content="VergeIO追蹤">
+<meta name="application-name" content="VergeIO追蹤">
+<meta name="theme-color" content="#0B6E4F">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<script>
+  // 從主畫面按鈕開啟（新分頁、沒有上一頁）→ 直接跳到系統
+  var TARGET = "https://script.google.com/macros/s/AKfycbyuPzNpAwDsTJGlfBf7z6-46JnDq1vv5qEUMvjZu-VHgqO4zkdx_mS2Ga03QRWwLTE8/exec";
+  if (history.length <= 1 && location.hash !== "#setup") location.replace(TARGET);
+</script>
+<style>
+  body{margin:0;font:16px/1.6 -apple-system,"PingFang TC","Noto Sans TC",sans-serif;background:#F3F4F7;color:#1D2433;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:24px;box-sizing:border-box}
+  .box{max-width:380px;text-align:center}
+  img{width:96px;height:96px;border-radius:22px;box-shadow:0 4px 14px rgba(0,0,0,.15)}
+  h1{font-size:22px;margin:16px 0 8px}
+  ol{text-align:left;background:#fff;border-radius:12px;padding:14px 14px 14px 34px;margin:16px 0}
+  a.btn{display:block;background:#0B6E4F;color:#fff;text-decoration:none;font-weight:700;padding:14px;border-radius:12px}
+</style>
+</head>
+<body>
+<div class="box">
+  <img src="apple-touch-icon.png" alt="">
+  <h1>VergeIO 報備追蹤</h1>
+  <p>把這頁加到手機主畫面，之後點按鈕就會直接開啟系統。</p>
+  <ol>
+    <li>iPhone：按 Safari 下方「分享」→「加入主畫面」</li>
+    <li>Android：按 Chrome 右上角「⋮」→「加到主畫面」</li>
+  </ol>
+  <a class="btn" href="https://script.google.com/macros/s/AKfycbyuPzNpAwDsTJGlfBf7z6-46JnDq1vv5qEUMvjZu-VHgqO4zkdx_mS2Ga03QRWwLTE8/exec">直接開啟 →</a>
+</div>
+</body>
+</html>
