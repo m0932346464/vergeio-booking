@@ -1,8 +1,8 @@
 {
   "name": "三星報備追蹤",
   "short_name": "三星追蹤",
-  "start_url": "./",
-  "display": "browser",
+  "start_url": "./?app",
+  "display": "standalone",
   "theme_color": "#1428A0",
   "background_color": "#F3F4F7",
   "icons": [
